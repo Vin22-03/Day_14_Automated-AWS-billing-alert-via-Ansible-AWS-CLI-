@@ -1,0 +1,6 @@
+# vars.yml
+
+topic_name: billing-alert-topic
+alert_email: vinay.venvin@gmail.com     # Replace with your real email
+billing_threshold: 10.00                 # USD alert threshold
+region: us-east-1
